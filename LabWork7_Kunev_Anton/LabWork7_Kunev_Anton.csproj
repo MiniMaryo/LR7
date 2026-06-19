@@ -45,6 +45,12 @@
     <Reference Include="System.Resources.Extensions">
       <HintPath>$(NuGetPackageRoot)system.resources.extensions\10.0.0\lib\net462\System.Resources.Extensions.dll</HintPath>
     </Reference>
+    <Reference Include="System.Formats.Nrbf">
+      <HintPath>$(NuGetPackageRoot)system.formats.nrbf\10.0.0\lib\net462\System.Formats.Nrbf.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>$(NuGetPackageRoot)system.memory\4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Core" />
@@ -102,6 +108,8 @@
   <ItemGroup>
     <PackageReference Include="EntityFramework" Version="6.5.1" />
     <PackageReference Include="System.Resources.Extensions" Version="10.0.0" />
+    <PackageReference Include="System.Formats.Nrbf" Version="10.0.0" />
+    <PackageReference Include="System.Memory" Version="4.6.3" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
